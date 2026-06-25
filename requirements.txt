@@ -1,0 +1,8 @@
+# This project uses only Python's built-in standard library.
+# No external/third-party packages are required.
+#
+# Minimum Python version: 3.6+
+#
+# (This file is included to follow standard professional project
+# structure and for future scalability, in case dependencies are
+# added later, e.g. for Project 2 onward.)
